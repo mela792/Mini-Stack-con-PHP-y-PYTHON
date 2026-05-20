@@ -1,7 +1,5 @@
 # Mini-Stack-con-PHP-y-PYTHON
 
-# Mini Stack con PHP y Python
-
 Este mini proyecto sirve para demostrar como dos lenguajes pueden trabajar juntos:
 
 - PHP se encarga de la pagina web.
